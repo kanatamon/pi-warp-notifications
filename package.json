@@ -1,0 +1,33 @@
+{
+  "name": "pi-warp-notifications",
+  "version": "0.1.0",
+  "description": "Pi extension that sends Warp CLI-agent native notifications.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "warp",
+    "notifications",
+    "cli-agent"
+  ],
+  "license": "MIT",
+  "author": "kanatamon",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kanatamon/pi-warp-notifications.git"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit --pretty false --ignoreConfig --module ESNext --target ESNext extensions/warp-notifications.ts"
+  }
+}
